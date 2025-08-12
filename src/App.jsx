@@ -7,7 +7,7 @@ function App() {
     <main className="container my-5">
       <h1>Hola mundo</h1>
       <Bienvenidos />
-      <TeoriaComponentes />
+      <TeoriaComponentes comision='Web 13'/>
     </main>
   );
 }

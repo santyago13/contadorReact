@@ -1,4 +1,4 @@
-const TeoriaComponentes = () => {
+const TeoriaComponentes = (props) => {
   return (
     <section>
       <h2>Componentes de React</h2>
@@ -17,6 +17,9 @@ const TeoriaComponentes = () => {
         de interfaces interactivas, donde los cambios en los datos se reflejan
         automáticamente en la interfaz de usuario.
       </p>
+      <div class="alert alert-primary" role="alert">
+        Comision: {props.comision} Modulo: ---
+      </div>
     </section>
   );
 };
