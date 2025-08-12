@@ -1,7 +1,15 @@
-function App() {
+import Bienvenidos from "./components/Bienvenidos";
+import TeoriaComponentes from "./components/TeoriaComponentes";
 
-  return 
-  <h1>hola mundo</h1>
+function App() {
+  // Aquí puedes agregar más lógica o componentes según sea necesario
+  return (
+    <main className="container my-5">
+      <h1>Hola mundo</h1>
+      <Bienvenidos />
+      <TeoriaComponentes />
+    </main>
+  );
 }
 
-export default App
+export default App;
